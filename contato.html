@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sartcine — Contato</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <header>
+    <div class="logo">🎬 Sartcine</div>
+    <nav>
+      <a href="index.html">Filmes</a>
+      <a href="contato.html" class="active">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" style="min-height: 28vh;">
+    <h1>Fale <span class="accent">Comigo</span></h1>
+    <p class="hero-sub">Sugestões de filmes? Críticas? Manda ver!</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-card">
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+          <span class="error-msg" id="erro-nome">Por favor, informe seu nome.</span>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          <span class="error-msg" id="erro-email">Informe um e-mail válido.</span>
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui sua mensagem..." required></textarea>
+          <span class="error-msg" id="erro-mensagem">A mensagem não pode estar vazia.</span>
+        </div>
+        <button type="submit" class="btn-submit" id="btnEnviar">
+          <span id="btn-texto">Enviar Mensagem</span>
+          <span id="btn-loader" style="display:none">Enviando...</span>
+        </button>
+      </form>
+      <div class="success-msg" id="successMsg">
+        <span>🎬</span>
+        <h3>Mensagem enviada!</h3>
+        <p>Obrigado pelo contato. Responderei em breve.</p>
+        <button onclick="resetForm()">Enviar outra</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito por <strong>Murilo Sarti</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

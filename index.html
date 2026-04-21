@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sartcine — Meus Filmes Favoritos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <header>
+    <div class="logo">🎬 Sartcine</div>
+    <nav>
+      <a href="index.html" class="active">Filmes</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Minha <span class="accent">Vitrine</span><br/>de Cinema</h1>
+    <p class="hero-sub">Os filmes que eu mais gosto.</p>
+  </section>
+
+  <section class="movies">
+
+    <div class="card" onclick="openModal('modal1')">
+      <div class="card-img-wrap">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGTAodbZkqUQ99fBwkfD1QNDDjOv0cH4Ngvw&s"
+          alt="Gente Grande 2"
+          onerror="this.src='https://via.placeholder.com/300x450?text=Gente+Grande+2'"
+        />
+        <div class="card-overlay">
+          <span class="ver-mais">Ver mais</span>
+        </div>
+      </div>
+      <div class="card-info">
+        <span class="genre-tag">Comédia</span>
+        <h2>Gente Grande 2</h2>
+        <p class="year">2013</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openModal('modal2')">
+      <div class="card-img-wrap">
+        <img
+          src="https://play-lh.googleusercontent.com/N77PUO_MDFZ9Yc3pWPEklRn4Sy0MmeXu1Tge_B6qjMUoOBsdMDqSxNfcS7onkExyCrs"
+          alt="Gigantes de Aço"
+          onerror="this.src='https://via.placeholder.com/300x450?text=Gigantes+de+Aco'"
+        />
+        <div class="card-overlay">
+          <span class="ver-mais">Ver mais</span>
+        </div>
+      </div>
+      <div class="card-info">
+        <span class="genre-tag">Ação / Ficção</span>
+        <h2>Gigantes de Aço</h2>
+        <p class="year">2011</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openModal('modal3')">
+      <div class="card-img-wrap">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/pt/thumb/9/9b/Avengers_Endgame.jpg/250px-Avengers_Endgame.jpg"
+          alt="Vingadores: Ultimato"
+          onerror="this.src='https://via.placeholder.com/300x450?text=Vingadores+Ultimato'"
+        />
+        <div class="card-overlay">
+          <span class="ver-mais">Ver mais</span>
+        </div>
+      </div>
+      <div class="card-info">
+        <span class="genre-tag">Ação / Super-Heróis</span>
+        <h2>Vingadores: Ultimato</h2>
+        <p class="year">2019</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Modal Gente Grande 2 -->
+  <div class="modal-backdrop" id="modal1" onclick="closeModal('modal1')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal1')">✕</button>
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGTAodbZkqUQ99fBwkfD1QNDDjOv0cH4Ngvw&s"
+        alt="Gente Grande 2"
+        onerror="this.src='https://via.placeholder.com/300x450?text=Gente+Grande+2'"
+      />
+      <div class="modal-info">
+        <span class="genre-tag">Comédia</span>
+        <h3>Gente Grande 2</h3>
+        <p class="year">2013 • Dennis Dugan</p>
+        <p class="modal-desc">Lenny Feder se mudou de volta para sua cidade natal com a família, e a rotina de adulto nunca foi tão caótica. Entre filhos adolescentes, esposas exigentes, valentões de infância reaparecendo e uma festa dos anos 80 que sai completamente do controle, Lenny e seus amigos Eric, Kurt e Marcus provam que crescer em idade não significa crescer de verdade. Uma comédia frenética sobre amizade, família e a eterna criança que existe em todo adulto.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Gigantes de Aço -->
+  <div class="modal-backdrop" id="modal2" onclick="closeModal('modal2')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal2')">✕</button>
+      <img
+        src="https://play-lh.googleusercontent.com/N77PUO_MDFZ9Yc3pWPEklRn4Sy0MmeXu1Tge_B6qjMUoOBsdMDqSxNfcS7onkExyCrs"
+        alt="Gigantes de Aço"
+        onerror="this.src='https://via.placeholder.com/300x450?text=Gigantes+de+Aco'"
+      />
+      <div class="modal-info">
+        <span class="genre-tag">Ação / Ficção</span>
+        <h3>Gigantes de Aço</h3>
+        <p class="year">2011 • Shawn Levy</p>
+        <p class="modal-desc">Em 2020, o boxe humano foi substituído por batalhas de robôs controlados remotamente. Charlie Kenton, ex-lutador falido, tenta sobreviver nesse mundo até reencontrar seu filho de 11 anos, Max, que não via há anos. Juntos, eles descobrem Atom, um robô sucateiro antigo com algo especial: a capacidade de espelhar os movimentos humanos. Com treino, determinação e o vínculo improvável entre pai e filho, Atom vai desafiar os maiores campeões da liga — e mudar as vidas dos dois para sempre.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Vingadores: Ultimato -->
+  <div class="modal-backdrop" id="modal3" onclick="closeModal('modal3')">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('modal3')">✕</button>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/pt/thumb/9/9b/Avengers_Endgame.jpg/250px-Avengers_Endgame.jpg"
+        alt="Vingadores: Ultimato"
+        onerror="this.src='https://via.placeholder.com/300x450?text=Vingadores+Ultimato'"
+      />
+      <div class="modal-info">
+        <span class="genre-tag">Ação / Super-Heróis</span>
+        <h3>Vingadores: Ultimato</h3>
+        <p class="year">2019 • Anthony e Joe Russo</p>
+        <p class="modal-desc">Após o devastador estalo de Thanos eliminar metade de todos os seres vivos do universo, os Vingadores sobreviventes carregam o peso da derrota e do luto por cinco longos anos. Quando uma janela improvável surge — uma viagem pelo Tempo Quântico — Tony Stark, Capitão América, Thor, Viúva Negra, Hulk e os demais se lançam em uma missão impossível para recuperar as Joias do Infinito e reverter tudo. Uma batalha épica e emocionante que coloca em jogo não apenas o universo, mas o sacrifício definitivo de quem você menos espera.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Feito por <strong>Murilo Sarti</strong> · <a href="contato.html">Entre em contato</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
