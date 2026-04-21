@@ -30,10 +30,6 @@ sartcine/
 ├── contato.html      # Página de contato com formulário
 ├── style.css         # Estilos globais do projeto
 ├── script.js         # Funções de modal e validação do formulário
-└── imagens/
-    ├── gente-grande-2.jpg
-    ├── gigantes-de-aco.jpg
-    └── vingadores-ultimato.jpg
 ```
 
 ---
